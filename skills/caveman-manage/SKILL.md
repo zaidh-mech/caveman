@@ -1,5 +1,6 @@
 ---
 name: caveman-manage
+disable-model-invocation: true
 description: >
   Inspect Caveman Cloud's experiment lifecycle and block unsafe execution. Use
   when asked to start, approve, cancel, promote or roll back a Caveman

@@ -1,5 +1,6 @@
 ---
 name: surgical-patch
+disable-model-invocation: true
 description: Fix bugs and small behavior changes at the narrowest responsible layer. Use when regression proof, preserved surrounding behavior, and task-relevant tests matter.
 ---
 

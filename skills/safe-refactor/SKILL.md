@@ -1,5 +1,6 @@
 ---
 name: safe-refactor
+disable-model-invocation: true
 description: Restructure code while preserving behavior. Use for extraction, consolidation, ownership moves, or cleanup where verification must bracket structural edits.
 ---
 

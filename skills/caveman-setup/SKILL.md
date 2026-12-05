@@ -1,5 +1,6 @@
 ---
 name: caveman-setup
+disable-model-invocation: true
 description: >
   Wire a repository through the Caveman Cloud gateway so every LLM request is
   measured, with no behavior change. Use for "set up caveman" or adding LLM

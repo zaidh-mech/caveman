@@ -1,5 +1,6 @@
 ---
 name: caveman-discover
+disable-model-invocation: true
 description: >
   Find and label every LLM workflow in the repository so Caveman Cloud groups
   spend by workflow instead of one bucket. Use for "discover workflows" or
